@@ -1,6 +1,6 @@
 # Joclean
 
-The (very) starter code for formalizing the [_Joy of Cryptography_](https://joyofcryptography.com/) in Lean4.
+The (very) starter code for formalizing the [_Joy of Cryptography_](https://joyofcryptography.com/) in Lean4, made as a final project for the [PROOF101](https://danieldia-dev.github.io/proofs/) course led by Daniel Dia.
 
 ## Overview
 
